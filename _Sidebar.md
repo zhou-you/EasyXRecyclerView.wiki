@@ -1,7 +1,28 @@
 ### [XRecyclerview功能介绍](https://github.com/zhou-you/EasyXRecyclerView/wiki/recyclerview)
-
-***
-
+- [添加(单个/多个)HeaderViw、FooterView](https://github.com/zhou-you/RxEasyHttp/wiki)
+- [移除HeaderViw、FooterView](https://github.com/zhou-you/RxEasyHttp/wiki)
+- [下拉刷新和加载更多样式](https://github.com/zhou-you/RxEasyHttp/wiki)
+- [开启和禁止下拉刷新、加载更多功能](https://github.com/zhou-you/RxEasyHttp/wiki)
+- [设置底部加载文字提示](https://github.com/zhou-you/RxEasyHttp/wiki)
+- [下拉刷新完成](https://github.com/zhou-you/RxEasyHttp/wiki)
+- [上拉加载更多完成](https://github.com/zhou-you/RxEasyHttp/wiki)
+- [数据加载完成](https://github.com/zhou-you/RxEasyHttp/wiki)
+- [开启进入页面自动刷新](https://github.com/zhou-you/RxEasyHttp/wiki)
+- [自定义下拉刷新View](https://github.com/zhou-you/RxEasyHttp/wiki)
+- [自定义加载更多View](https://github.com/zhou-you/RxEasyHttp/wiki)
+- [滑动和加载更多事件监听](https://github.com/zhou-you/RxEasyHttp/wiki)
+- [设置分割线](https://github.com/zhou-you/RxEasyHttp/wiki)
+- [设置侧滑菜单](https://github.com/zhou-you/RxEasyHttp/wiki)
+- [设置sticky悬停](https://github.com/zhou-you/RxEasyHttp/wiki)
+- [完整示例](https://github.com/zhou-you/RxEasyHttp/wiki)
 ### [RecyclerView万能适配器功能介绍](https://github.com/zhou-you/EasyXRecyclerView/wiki/adapter)
-
-***
+- [特性](https://github.com/zhou-you/EasyXRecyclerView/wiki/adapter)
+- [主要相关类介绍](https://github.com/zhou-you/EasyXRecyclerView/wiki/adapter)
+- [支持的数据操作接口介绍](https://github.com/zhou-you/EasyXRecyclerView/wiki/adapter)
+- [万能适配器使用介绍](https://github.com/zhou-you/EasyXRecyclerView/wiki/adapter)
+- [多Item布局使用介绍](https://github.com/zhou-you/EasyXRecyclerView/wiki/adapter)
+- [添加Item事件](https://github.com/zhou-you/EasyXRecyclerView/wiki/adapter)
+- [Item拖拽使用介绍](https://github.com/zhou-you/EasyXRecyclerView/wiki/adapter)
+- [Item动画使用介绍](https://github.com/zhou-you/EasyXRecyclerView/wiki/adapter)
+- [状态页面适配器介绍](https://github.com/zhou-you/EasyXRecyclerView/wiki/adapter)
+- [分组显示](https://github.com/zhou-you/EasyXRecyclerView/wiki/adapter)
