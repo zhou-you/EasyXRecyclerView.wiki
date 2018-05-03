@@ -2,6 +2,7 @@
 XRecyclerView基于RecyclerView的封装，在原有功能的基础上支持刷新、加载更多、自定义刷新加载更多、添加头部、尾部等
 #### 添加(单个/多个)HeaderViw、FooterView
 可以添加单个或者多个普通HeaderViw、FooterView,支持内容为LinearLayoutManager和GridLayoutManager。
+
 **方式一：**
 ```
 //添加一个头部view
