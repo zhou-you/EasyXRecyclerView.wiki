@@ -1,4 +1,4 @@
-##万能适配器Adapter功能介绍
+## 万能适配器Adapter功能介绍
 RecyclerView适配器的传统使用方法是继承`RecyclerView.Adapter<RecyclerView.ViewHolder>`相信大家都很清楚（不清楚的请先自行学习官方使用方式），这里为什么提供一种万能适配器呢？主要是方便快捷的开发，一种最佳偷懒姿势，打造属于RecyclerView的万能适配器Adapter和ViewHolder、以及更简单方便的数据绑定和操作。
 #### 特性
 - 优化了Adapter代码，减少了代码量
