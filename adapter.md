@@ -43,7 +43,7 @@ HelperRecyclerViewAdapter是继承于BaseRecyclerViewAdapter同时实现了DataH
 
 | 方法 | 描述 |
 |--------|--------|
-|  **void add(int position, T data);**   |   添加单个数据data到指定位置position  |
+|  **void add(int position, T data);**    |   添加单个数据data到指定位置position  |
 |  addAll(int startPosition, List<T> datas)  |   添加数据集合datas到指定位置position  |
 |   addItemToHead(T data)  | 添加单个数据data到列表头部  |
 |   addItemsToHead(List<T> datas)  | 添加数据集datas到列表头部  |
@@ -51,15 +51,15 @@ HelperRecyclerViewAdapter是继承于BaseRecyclerViewAdapter同时实现了DataH
 |   addItemsToLast(List<T> datas) | 添加数据集合datas到列表尾部  |
 |   alterObj(T oldData, T newData)  | 将集合中的数据oldDagta修改成新数据newData  |
 |   alterObj(int index, T data)  | 将index位置的数据修改成data  |
-| ** clear()**   | 情空所有数据  |
-| **  contains(T data)**  | 判断集合中是否包含数据data  |
-|  ** getData(int index)**  |  获取index位置的数据，return T |
+|   **clear()** | 情空所有数据  |
+| **contains(T data)**   | 判断集合中是否包含数据data  |
+| **getData(int index)** |  获取index位置的数据，return T |
 |    isEnabled(int position) | 判断position位置是否有效  |
 |   remove(T data)  | 移除集合中的数据data  |
 |   removeToIndex(int index)  | 移除结合中index位置的数据  |
 |   removeToIndex(int index)  | 移除结合中index位置的数据  |
 |  replaceAll(List<T> datas)| 替换适配器集合中所有的数据 |
-|  **setListAll(List<T> datas)**| 覆盖所有数据 |
+| **setListAll(List<T> datas)** | 覆盖所有数据 |
 
 *注：
 1.需要先调用`setListAll(List<T> datas)`或者从适配器构造方法里装载数据后，再允许操作其它方法。
